@@ -96,5 +96,5 @@ It replies with the fallback message ("I couldn't find anything about that in my
 - Optional bonus: `streamlit_app/` contains a browser chat UI that reuses `assistant.py`. It is not part of the required deliverables and is the only place that needs Streamlit (`pip install -r streamlit_app/requirements.txt`, then `streamlit run streamlit_app/app.py`).
 - The core project (`assistant.py`) uses only the Python standard library and scikit-learn.
 - There are no API calls and no internet access anywhere in the project.
-- Other help used: I used Claude (an AI assistant) to help plan the build flow and to write and check the code and this README. I also read the scikit-learn documentation for `TfidfVectorizer` and `cosine_similarity`.
+- Other help used: I used AI assistance for planning and code review. I also read the scikit-learn documentation for `TfidfVectorizer` and `cosine_similarity`.
 - The optional stretch goals were not attempted.
